@@ -1,0 +1,2 @@
+# AdminApp
+SodaShop admin application
